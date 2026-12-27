@@ -24,7 +24,11 @@
 
 **Оптимизация и исследование операций.** Линейное и целочисленное программирование (метод ветвей и границ, метод Гомори), задачи о назначениях, о рюкзаке, о замене оборудования. Графы: Дейкстра, Флойд–Уоршелл, Краскал, Прим, Форд–Фалкерсон. Муравьиный алгоритм, сетевое планирование, многокритериальная оптимизация и МАИ, теория игр.
 
-**Имитационное моделирование.** AnyLogic: агентные и дискретно-событийные модели (эпидемия SIR, сегрегация Шеллинга, банк, аэропорт, перекрёсток).
+**Анализ сетей и текстов.** NetworkX: PageRank, центральности, модулярность, поиск сообществ. NLTK и pymorphy3: токенизация, лемматизация, части речи, закон Ципфа.
+
+**Имитационное моделирование.** AnyLogic: агентные и дискретно-событийные модели (эпидемия SIR, сегрегация Шеллинга, банк, аэропорт, перекрёсток). Монте-Карло на Python.
+
+**Компьютерное зрение.** OpenCV: сегментация по цвету, вычитание фона, контуры.
 
 **BI и другие инструменты.** Yandex DataLens, Excel (сводные таблицы, ВПР, ИНДЕКС и ПОИСКПОЗ), KNIME, Wolfram Mathematica.
 
@@ -33,6 +37,10 @@
 ## Проекты
 
 - [Кто заполняет трибуны на фигурном катании](https://github.com/chigerokii/figure-skating-attendance). Официальной статистики нет, поэтому датасет посещаемости 1998–2026 годов собран по пресс-релизам и репортажам. Будни заполнены на 38–65%, выходные продаются в аншлаг, малые арены заполняются лучше больших. GitHub Actions каждый день отслеживает цены перепродажи билетов на чемпионат России: сейчас они в 3–9 раз выше официальных.
+- [Окупится ли майнинговая ферма](https://github.com/chigerokii/mining-farm-monte-carlo). Имитационная модель с настоящей цепочкой блоков и Монте-Карло. На 500 прогонах ферма окупается примерно в 75% случаев, медианный срок почти три года. Если цена биткойна в среднем не растёт, вероятность падает до 59%.
+- [Что меняется в романе после перевода](https://github.com/chigerokii/novel-translation-nlp). Оригинал и перевод, по 50 с лишним тысяч слов, NLTK и pymorphy3. Имён героев в переводе на 66% больше, местоимений на 40% меньше, но замена местоимений именами объясняет не больше 39% этой разницы.
+- [Анализ сетей с нуля](https://github.com/chigerokii/network-analysis-from-scratch). PageRank, модель ДеГроота, модулярность и разрежение графа без готовых функций, со сверкой через NetworkX и точное решение.
+- [Рисование жестами на OpenCV](https://github.com/chigerokii/opencv-gesture-painting). Программа считает пальцы на видео и рисует по жестам, без нейросетей. Командный проект, проверен на синтетических кадрах.
 - [Классификация основных средств (ВКР)](https://github.com/chigerokii/fixed-assets-classification-thesis). Реальные данные ООО «НИИгазэкономика», 12,6 тыс. объектов и сотни несбалансированных классов. HDBSCAN с метрикой Gower, Isolation Forest, десяток моделей. Разбиение задачи по единицам измерения подняло точность с 0,625 до 0,707, трудозатраты на разметку снижаются с 840 до 414 чел.-ч.
 - [Классификация основных средств по характеристикам (курсовая)](https://github.com/chigerokii/fixed-assets-classification-coursework). Предшественник ВКР: трубопроводы, ЛЭП и энергообъекты, SMOTE внутри пайплайна, GridSearchCV. CatBoost даёт максимум метрик, но обучается в 50–125 раз дольше дерева или KNN при выигрыше от −0,2 до +1,8 п.п. F1.
 - [SQL на PostgreSQL](https://github.com/chigerokii/sql-practice-postgresql). Оконные функции, CTE, рекурсия, JSON на учебных базах. GitHub Actions поднимает PostgreSQL, прогоняет все запросы и сохраняет результаты для графиков.
@@ -51,4 +59,4 @@
 
 ---
 
-**In English.** Data analyst based in St Petersburg. I'm in the first year of an MSc in Applied Mathematics and Computer Science at St Petersburg State University of Economics, after a BSc in Economics (mathematical modelling and data analysis) from the same university. I work with Python, SQL, statistics and A/B testing, ML (scikit-learn, CatBoost, SHAP, Keras), econometrics and optimisation. I'd like to work in fintech. Telegram: [@chigerokii](https://t.me/chigerokii).
+**In English.** Data analyst based in St Petersburg. I'm in the first year of an MSc in Applied Mathematics and Computer Science at St Petersburg State University of Economics, after a BSc in Economics (mathematical modelling and data analysis) from the same university. I work with Python, SQL, statistics and A/B testing, ML (scikit-learn, CatBoost, SHAP, Keras), econometrics, optimisation, Monte Carlo simulation and basic NLP. I'd like to work in fintech. Telegram: [@chigerokii](https://t.me/chigerokii).
